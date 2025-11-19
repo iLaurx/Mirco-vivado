@@ -1,0 +1,31 @@
+Time resolution is 1 ps
+Note: TEST: NOP (0000)
+Time: 0 ps  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: MOV_IMM (0001)
+Time: 20 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: MOV_REG (0010)
+Time: 40 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: ADD (0011)
+Time: 60 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: SUB (0100)
+Time: 80 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: AND (0101)
+Time: 100 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: OR (0110)
+Time: 120 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: XOR (0111)
+Time: 140 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: SHL (1000)
+Time: 160 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: SHR (1001)
+Time: 180 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: BCD_ADD (1010)
+Time: 200 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: BCD_SUB (1011)
+Time: 220 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: GRAY_ENC (1100)
+Time: 240 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: TEST: GRAY_DEC (1101)
+Time: 260 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd
+Note: FIN DEL TESTBENCH
+Time: 280 ns  Iteration: 0  Process: /ControlUnit_tb/stim_proc  File: C:/Users/diego/Desktop/Vivados/Micro/ControlUnit/ControlUnit.srcs/sim_1/new/ControlUnit_tb.vhd

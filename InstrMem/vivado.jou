@@ -1,0 +1,40 @@
+#-----------------------------------------------------------
+# Vivado v2025.1.1 (64-bit)
+# SW Build 6233196 on Thu Sep 11 21:27:30 MDT 2025
+# IP Build 6232796 on Fri Sep 12 01:46:16 MDT 2025
+# SharedData Build 6233195 on Thu Sep 11 17:56:43 MDT 2025
+# Start of session at: Tue Nov 18 02:22:13 2025
+# Process ID         : 5492
+# Current directory  : C:/Users/diego/Desktop/Vivados/Micro/InstrMem
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent7384 C:\Users\diego\Desktop\Vivados\Micro\InstrMem\InstrMem.xpr
+# Log file           : C:/Users/diego/Desktop/Vivados/Micro/InstrMem/vivado.log
+# Journal file       : C:/Users/diego/Desktop/Vivados/Micro/InstrMem\vivado.jou
+# Running On         : LAPTOP-S6K8D7K4
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 7 8845HS w/ Radeon 780M Graphics
+# CPU Frequency      : 3793 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16390 MB
+# Swap memory        : 4563 MB
+# Total Virtual      : 20953 MB
+# Available Virtual  : 6295 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/diego/Desktop/Vivados/Micro/InstrMem/InstrMem.xpr
+update_compile_order -fileset sources_1
+1
+launch_simulation
+export_ip_user_files -of_objects  [get_files C:/Users/diego/Desktop/Vivados/Micro/InstrMem/InstrMem.srcs/sim_1/new/InstrMem_tb.vhd] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/Users/diego/Desktop/Vivados/Micro/InstrMem/InstrMem.srcs/sim_1/new/InstrMem_tb.vhd
+file delete -force C:/Users/diego/Desktop/Vivados/Micro/InstrMem/InstrMem.srcs/sim_1/new/InstrMem_tb.vhd
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/diego/Desktop/Vivados/Micro/InstrMem/InstrMem.srcs/sim_1/new/InstrMem_tb.vhd w ]
+add_files -fileset sim_1 C:/Users/diego/Desktop/Vivados/Micro/InstrMem/InstrMem.srcs/sim_1/new/InstrMem_tb.vhd
+update_compile_order -fileset sim_1
+launch_simulation
+update_compile_order -fileset sim_1
+launch_simulation
+source InstrMem_tb.tcl
+close_sim
